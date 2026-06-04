@@ -12,7 +12,7 @@ import { ClipboardItem, SharedFile, Peer, SyncMessage } from './src/types';
 
 const app = express();
 const server = http.createServer(app);
-const PORT = 3000;
+const PORT = process.env.PORT ? parseInt(process.env.PORT) : 3000;
 
 // Maximum number of items in in-memory room clipboards to prevent crashes
 const MAX_CLIPBOARD_ITEMS = 25;
